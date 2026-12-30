@@ -3,10 +3,168 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hello GitHub Pages</title>
+  <title>展会介绍 · 恒贝仓</title>
+  <style>
+    :root{
+      --ink:#1b2430; --muted:#5b6775; --line:#e3e8ee; --bg:#f6f8fa;
+      --brand:#1f5f99; --brand-dark:#153f66; --accent:#e07a3f; --white:#fff;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;
+      color:var(--ink);background:var(--bg);line-height:1.75;font-size:15px}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+    header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+    .logo{font-size:18px;font-weight:600;color:var(--brand);letter-spacing:1px}
+    .nav-links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
+    .nav-links a:hover{color:var(--brand)}
+    .hero{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:var(--white);padding:72px 0 64px}
+    .hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.45);border-radius:20px;
+      padding:3px 14px;font-size:12px;letter-spacing:2px;margin-bottom:20px}
+    .hero h1{font-size:38px;line-height:1.35;font-weight:600;margin-bottom:14px}
+    .hero p{font-size:16px;opacity:.9;max-width:640px}
+    .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+    .fact{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);
+      border-radius:10px;padding:16px 18px}
+    .fact span{display:block;font-size:12px;opacity:.8;margin-bottom:4px}
+    .fact strong{font-size:16px;font-weight:500}
+    section{padding:60px 0}
+    .section-head{margin-bottom:28px}
+    .section-head h2{font-size:24px;font-weight:600;margin-bottom:6px}
+    .section-head p{color:var(--muted);font-size:14px}
+    .section-head h2::before{content:"";display:inline-block;width:4px;height:20px;
+      background:var(--accent);border-radius:2px;margin-right:10px;vertical-align:-3px}
+    .card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:28px}
+    .intro{font-size:15px;color:var(--muted)}
+    .intro p+p{margin-top:14px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .feature{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:24px}
+    .feature .num{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;
+      border-radius:8px;background:var(--brand);color:var(--white);font-size:13px;margin-bottom:14px}
+    .feature h3{font-size:17px;font-weight:600;margin-bottom:6px}
+    .feature p{color:var(--muted);font-size:14px}
+    .info-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .info-item{display:flex;gap:12px;padding:14px 16px;background:var(--white);
+      border:1px solid var(--line);border-radius:10px}
+    .info-item b{color:var(--brand);font-size:13px;min-width:56px;font-weight:600}
+    .info-item span{font-size:14px;color:var(--ink)}
+    .cta{background:var(--white);border:1px solid var(--line);border-radius:12px;
+      padding:32px;text-align:center}
+    .cta h3{font-size:20px;font-weight:600;margin-bottom:8px}
+    .cta p{color:var(--muted);margin-bottom:18px}
+    .btn{display:inline-block;background:var(--brand);color:var(--white);border-radius:8px;
+      padding:10px 26px;font-size:14px}
+    footer{background:var(--ink);color:#b9c3ce;padding:28px 0;font-size:13px;text-align:center}
+    .todo{color:var(--accent);font-weight:500}
+    @media(max-width:720px){
+      .nav-links{display:none}
+      .hero{padding:52px 0 44px}
+      .hero h1{font-size:28px}
+      .facts,.grid,.info-list{grid-template-columns:1fr}
+    }
+  </style>
 </head>
 <body>
-  <h1>Hello GitHub Pages</h1>
-  <p>静态站点初始化完成，等待部署。</p>
+
+<!-- 修改 1：顶部名称与导航 -->
+<header>
+  <div class="wrap nav">
+    <div class="logo">恒贝仓 · 展会介绍</div>
+    <nav class="nav-links">
+      <a href="#about">展会简介</a>
+      <a href="#highlights">展区亮点</a>
+      <a href="#info">参展信息</a>
+      <a href="#metro">交通指南</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<!-- 修改 2：主标题、副标题、时间地点主办方 -->
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">EXHIBITION 2026</span>
+    <h1>2026 展会介绍</h1>
+    <p>汇聚行业资源，展示最新产品与交流成果。欢迎莅临现场，与我们面对面沟通合作。</p>
+    <div class="facts">
+      <div class="fact"><span>展会时间</span><strong class="todo">待填写（如 2026年X月X日）</strong></div>
+      <div class="fact"><span>展会地点</span><strong class="todo">待填写（展馆名称）</strong></div>
+      <div class="fact"><span>主办 / 参展单位</span><strong class="todo">待填写（单位名称）</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- 修改 3：展会简介正文 -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><h2>展会简介</h2><p>用两三句话介绍本次展会的背景与定位</p></div>
+    <div class="card intro">
+      <p class="todo">【此处替换为展会介绍正文：为什么举办、面向谁、集中展示什么内容。】</p>
+      <p>本届展会聚焦行业交流与合作对接，现场设置产品展示、方案讲解与商务洽谈等环节，
+        为参会嘉宾提供直观了解与高效沟通的平台。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 修改 4：展区亮点，可增删卡片 -->
+<section id="highlights" style="background:#eef2f6">
+  <div class="wrap">
+    <div class="section-head"><h2>展区亮点</h2><p>把最想让客户看到的几点放在这里</p></div>
+    <div class="grid">
+      <div class="feature"><div class="num">01</div><h3>产品与成果展示</h3>
+        <p class="todo">【替换为具体展品、系列或主打方案】</p></div>
+      <div class="feature"><div class="num">02</div><h3>现场交流与洽谈</h3>
+        <p>与专业团队面对面沟通需求，现场解答疑问、对接合作。</p></div>
+      <div class="feature"><div class="num">03</div><h3>行业趋势分享</h3>
+        <p class="todo">【替换为论坛、宣讲或技术分享主题】</p></div>
+      <div class="feature"><div class="num">04</div><h3>合作与资源对接</h3>
+        <p>面向渠道、供应商与合作伙伴，提供交流对接机会。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 修改 5：时间、地点、交通、联系方式 -->
+<section id="info">
+  <div class="wrap">
+    <div class="section-head"><h2>参展信息</h2><p>方便来访者快速获取关键信息</p></div>
+    <div class="info-list">
+      <div class="info-item"><b>时间</b><span class="todo">待填写：开展日期与每日时段</span></div>
+      <div class="info-item"><b>地点</b><span class="todo">待填写：展馆地址、展位号</span></div>
+      <div class="info-item"><b>交通</b><span>可参考下方郑州地铁线路图，按展馆就近站点规划路线</span></div>
+      <div class="info-item"><b>联系</b><span class="todo">待填写：联系人与电话</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 修改 7：交通指南图片（放到 site/images/，点击可看原图） -->
+<section id="metro" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><h2>交通指南 · 郑州地铁线路图</h2><p>点击图片可打开原图放大，手机支持双指缩放查看站名</p></div>
+    <div class="card" style="padding:16px;text-align:center">
+      <a href="images/zhengzhou-metro.png" target="_blank" rel="noopener">
+        <img src="images/zhengzhou-metro.png" alt="郑州地铁线路图"
+             style="width:100%;height:auto;border-radius:8px;display:block" loading="lazy">
+      </a>
+      <p style="font-size:13px;color:var(--muted);margin-top:12px">线路信息以郑州地铁官方公布为准</p>
+    </div>
+  </div>
+</section>
+
+<!-- 修改 6：行动号召与联系方式 -->
+<section id="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta">
+      <h3>欢迎莅临交流</h3>
+      <p class="todo">【可填写预约方式、微信二维码说明或资料下载链接】</p>
+      <a class="btn" href="mailto:your-email@example.com">联系我们</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 恒贝仓 · 展会介绍页 &nbsp;|&nbsp; 信息以现场公布为准</div>
+</footer>
+
 </body>
 </html>
