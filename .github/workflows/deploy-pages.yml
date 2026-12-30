@@ -1,0 +1,41 @@
+# 纯静态站点（无构建步骤），由 init-pages.sh 生成
+# action 版本已核对官方 Releases Latest（2026-12-30）：
+# checkout@v7.0.1 / configure-pages@v6.0.0 / upload-pages-artifact@v5.0.1 / deploy-pages@v5.0.1
+# 若 Actions 运行异常，可回退官方 starter-workflows 组合 v4 / v5 / v3 / v5
+name: Deploy static site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v6
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
