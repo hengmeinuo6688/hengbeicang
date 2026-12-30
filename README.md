@@ -5,15 +5,17 @@
 - **在线地址**：https://hengmeinuo6688.github.io/hengbeicang/
 - **仓库地址**：https://github.com/hengmeinuo6688/hengbeicang
 - **所属账号**：`hengmeinuo6688`（公开仓库，默认分支 `main`）
-- **当前内容**：站点初始化示例页（`Hello GitHub Pages`），可按需替换为实际页面
+- **用途**：个人资料入口页 —— 把自己做好的文件放进来，用同一个网址在手机或电脑上随时打开查看
 
 ## 目录结构
 
 ```text
 .
 ├── README.md                          # 本说明文件（不会发布到站点）
-├── site/                              # 站点源码与发布产物目录
-│   └── index.html                     # 首页
+├── site/                              # 站点源码与发布产物目录（只发布这里的内容）
+│   ├── index.html                     # 资料页首页，文件列表入口
+│   ├── files/                         # 放 PDF、Word、PPT 等可下载/查看的资料（按需新建）
+│   └── images/                        # 放图片（按需新建）
 └── .github/
     └── workflows/
         └── deploy-pages.yml           # GitHub Actions 自动发布配置
